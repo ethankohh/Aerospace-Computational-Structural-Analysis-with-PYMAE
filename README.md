@@ -1,9 +1,7 @@
 # Aerospace Computational Structural Analysis w/ PYMAE
 Commented Python engineering examples adapted from Alex Kenan's PYMAE project.
 # Commented PYMAE Python Examples
-These Python files are adapted from Alex Kenan's PYMAE project:
-
-https://github.com/alexkenan/pymae
+These Python files are adapted from Alex Kenan's PYMAE project: https://github.com/alexkenan/pymae
 
 Original work: "Python for Mechanical and Aerospace Engineering" by Alex Kenan.
 
