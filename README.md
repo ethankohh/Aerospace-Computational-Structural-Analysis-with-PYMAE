@@ -1,4 +1,4 @@
-# PYMAE
+# Aerospace Computational Structural Analysis w/ PYMAE
 Commented Python engineering examples adapted from Alex Kenan's PYMAE project.
 
 # Commented PYMAE Python Examples
