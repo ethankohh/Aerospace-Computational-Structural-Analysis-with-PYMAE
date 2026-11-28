@@ -2,7 +2,6 @@
 Commented Python engineering examples adapted from Alex Kenan's PYMAE project.
 
 # Commented PYMAE Python Examples
-
 These Python files are adapted from Alex Kenan's PYMAE project:
 
 https://github.com/alexkenan/pymae
